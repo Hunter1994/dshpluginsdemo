@@ -1,0 +1,3 @@
+- insert:
+    - id: clock-widget
+      name: '@local/clock-widget'

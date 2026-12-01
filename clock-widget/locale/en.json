@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Clock widget",
+    "description": "Shows a live clock below the message composer, updating every second.",
+    "detail": "docs/DETAIL.md"
+  }
+}
