@@ -1,7 +1,6 @@
 {
   "name": "@local/clock-widget",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
   "engines": {
     "dsh": "^0.2.3-alpha.2"
