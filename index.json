@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "title": "Team plugins",
+  "plugins": [
+    {
+      "name": "@local/clock-widget",
+      "title": {
+        "en": "Clock widget",
+        "zh": "时钟小挂件"
+      },
+      "description": {
+        "en": "Shows a live clock below the message composer, updating every second.",
+        "zh": "在消息输入框下方显示一个每秒更新的实时时钟。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjE4IiByPSIxNSIgZmlsbD0iIzI0N2JiZiIvPgogIDxjaXJjbGUgY3g9IjE4IiBjeT0iMTgiIHI9IjE1IiBmaWxsPSJub25lIiBzdHJva2U9IiMxYTVhOGYiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHBhdGggZD0iTTE4IDkgTDE4IDE4IEwyNCAyMSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIi8+Cjwvc3ZnPgo=",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796114047,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Hunter1994/dshpluginsdemo",
+            "commit": "8420c9870479918227c66210ae7be431a8a521f5",
+            "path": "clock-widget"
+          },
+          "engines": {
+            "dsh": "^0.2.3-alpha.2"
+          }
+        }
+      ]
+    }
+  ]
+}
